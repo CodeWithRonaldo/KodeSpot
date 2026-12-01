@@ -279,7 +279,7 @@ function App() {
             Tell us what you’re thinking. We’ll bring curiosity, clear thinking,
             and a team that cares about getting it right.
           </p>
-          <a className={styles.contactButton} href="mailto:hello@kodespot.dev">
+          <a className={styles.contactButton} href="mailto:levelupdevs1@gmail.com">
             Say hello <ArrowIcon diagonal />
           </a>
         </div>
