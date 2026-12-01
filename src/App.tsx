@@ -154,7 +154,7 @@ function App() {
         <div className={styles.heroCopy}>
           <div className={styles.availability}>
             <span />
-            A small team for big ideas
+            A focused team for big ideas
           </div>
           <h1>Good ideas<br />deserve <span>good code.</span></h1>
           <p>
