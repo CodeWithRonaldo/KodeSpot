@@ -128,28 +128,9 @@ function ArrowIcon({ diagonal = false }: { diagonal?: boolean }) {
   )
 }
 
-function App() {
+function HomePage() {
   return (
-    <main>
-      <header className={styles.header}>
-        <a className={styles.wordmark} href="#top" aria-label="KodeSpot home">
-          <span className={styles.logoMark} aria-hidden="true">
-            <i />
-            <i />
-            <i />
-            <i />
-          </span>
-          <span>kode<span className={styles.wordmarkLight}>spot</span></span>
-        </a>
-        <nav className={styles.nav} aria-label="Main navigation">
-          <a href="#services">What we do</a>
-          <a href="#approach">Our approach</a>
-          <a href="#contact" className={styles.navContact}>
-            Get in touch <ArrowIcon diagonal />
-          </a>
-        </nav>
-      </header>
-
+    <div>
       <section className={styles.hero} id="top">
         <div className={styles.heroCopy}>
           <div className={styles.availability}>
@@ -170,7 +151,7 @@ function App() {
             </a>
           </div>
           <div className={styles.heroNote}>
-            <span>INDEPENDENT BY NATURE</span>
+            <span>CURIOUS BY NATURE</span>
             <span>COLLABORATIVE BY DESIGN</span>
           </div>
         </div>
@@ -235,7 +216,7 @@ function App() {
       <section className={styles.services} id="approach">
         <div className={styles.servicesHeading}>
           <span className={styles.kicker}>HOW WE CAN HELP</span>
-          <h2>Small team.<br /><span>Full picture.</span></h2>
+          <h2>One team.<br /><span>Full picture.</span></h2>
           <p>
             We bring the right people and the right questions to every project.
             No handoffs into the unknown—just good people, working closely.
@@ -285,21 +266,8 @@ function App() {
         </div>
       </section>
 
-      <footer className={styles.footer}>
-        <a className={styles.wordmark} href="#top" aria-label="KodeSpot, back to top">
-          <span className={styles.logoMark} aria-hidden="true">
-            <i />
-            <i />
-            <i />
-            <i />
-          </span>
-          <span>kode<span className={styles.wordmarkLight}>spot</span></span>
-        </a>
-        <span className={styles.footerNote}>Independent minds. Good things made.</span>
-        <a className={styles.backToTop} href="#top">BACK TO TOP ↑</a>
-      </footer>
-    </main>
+    </div>
   )
 }
 
-export default App
+export default HomePage
